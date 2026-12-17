@@ -24,7 +24,14 @@ On desktop, the quiz, word entry and word list share one screen (the spelling su
 
 ## Demo video
 
-(Paste the video link here)
+Recorded with sample data (no audio). Blue circles show where I tapped.
+
+| Phone (about 28 s) | Desktop, keyboard only (about 20 s) |
+|---|---|
+| <img src="docs/demo/demo-mobile.gif" width="300" alt="Phone demo"> | <img src="docs/demo/demo-desktop.gif" width="560" alt="Desktop demo"> |
+| Answer quiz questions (right and wrong) → add three words → Claude fills in meanings and examples and flags the misspelling recieve with "Did you mean: receive?" → word list | Pick with number keys, Enter for next → adding words shows generation in progress, then the spelling suggestion |
+
+Full-quality MP4: [phone](docs/demo/demo-mobile.mp4) · [desktop](docs/demo/demo-desktop.mp4)
 
 ## Features
 

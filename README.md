@@ -24,7 +24,14 @@ PC では、クイズ・登録・一覧を1画面に並べます（つづりの�
 
 ## デモ動画
 
-（ここに動画のリンクを貼る）
+サンプルデータで録画したものです（音声なし）。青い丸はタップした位置です。
+
+| スマホ（約28秒） | PC・キーボード操作（約20秒） |
+|---|---|
+| <img src="docs/demo/demo-mobile.gif" width="300" alt="スマホのデモ"> | <img src="docs/demo/demo-desktop.gif" width="560" alt="PC のデモ"> |
+| クイズに答える（正解・不正解）→ 単語を3つ登録 → Claude が意味・例文を生成し、つづりの誤り recieve に「もしかして: receive？」→ 一覧 | 数字キーで選択、Enter で次へ → 登録すると生成中の表示を経て「もしかして」が出る |
+
+高画質版（MP4）: [スマホ](docs/demo/demo-mobile.mp4) ・ [PC](docs/demo/demo-desktop.mp4)
 
 ## 主な機能
 
