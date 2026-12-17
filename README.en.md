@@ -8,11 +8,19 @@ A **personal** vocabulary PWA I built for TOEFL iBT prep. It runs spaced-repetit
 
 ## Screenshots
 
-| Mobile: quiz | Mobile: add words | Mobile: list | Desktop |
-|---|---|---|---|
-| ![Quiz](docs/screenshots/quiz-mobile.png) | ![Add](docs/screenshots/register.png) | ![List](docs/screenshots/list.png) | ![Desktop](docs/screenshots/desktop.png) |
+All screens use sample data.
 
-Images live in [docs/screenshots/](docs/screenshots/).
+| Today | Quiz | After answering |
+|---|---|---|
+| <img src="docs/screenshots/today-mobile.png" width="240" alt="Today screen"> | <img src="docs/screenshots/quiz-mobile.png" width="240" alt="Multiple-choice quiz"> | <img src="docs/screenshots/answer-mobile.png" width="240" alt="Result sheet"> |
+
+| Word list | Add words |
+|---|---|
+| <img src="docs/screenshots/list.png" width="240" alt="Word list"> | <img src="docs/screenshots/register.png" width="240" alt="Add words"> |
+
+On desktop, the quiz, word entry and word list share one screen (the spelling suggestion "もしかして" and the sentence saved by quick add are visible too).
+
+<img src="docs/screenshots/desktop.png" alt="Desktop screen">
 
 ## Demo video
 

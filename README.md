@@ -8,11 +8,19 @@ TOEFL iBT 対策のために作った、**自分専用**の単語学習 PWA で�
 
 ## スクリーンショット
 
-| スマホ: クイズ | スマホ: 登録 | スマホ: 一覧 | PC |
-|---|---|---|---|
-| ![クイズ](docs/screenshots/quiz-mobile.png) | ![登録](docs/screenshots/register.png) | ![一覧](docs/screenshots/list.png) | ![PC](docs/screenshots/desktop.png) |
+画面はすべてサンプルデータで撮影したものです。
 
-画像は [docs/screenshots/](docs/screenshots/) に置きます。
+| 今日 | クイズ | 回答後 |
+|---|---|---|
+| <img src="docs/screenshots/today-mobile.png" width="240" alt="今日の画面"> | <img src="docs/screenshots/quiz-mobile.png" width="240" alt="4択クイズ"> | <img src="docs/screenshots/answer-mobile.png" width="240" alt="回答後の結果シート"> |
+
+| 一覧 | 登録 |
+|---|---|
+| <img src="docs/screenshots/list.png" width="240" alt="単語一覧"> | <img src="docs/screenshots/register.png" width="240" alt="単語の登録"> |
+
+PC では、クイズ・登録・一覧を1画面に並べます（つづりの訂正候補「もしかして」と、クイック登録で保存した「出てきた文」も見えます）。
+
+<img src="docs/screenshots/desktop.png" alt="PC の画面">
 
 ## デモ動画
 
